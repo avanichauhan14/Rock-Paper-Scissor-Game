@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(245, 202, 210);
+}
+
+.navbar{
+    height: 4rem;
+    background-color: black;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choices{
+    height: 12rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.choice{
+    height: 9rem;
+    width: 9rem;
+    border-radius: 50%;
+    border: none;
+}
+.choice:hover{
+    border: 2px solid black;
+}
+#rock{
+    background-image: url("rock.jpeg");
+    background-size: contain;
+}
+#paper{
+    background-image: url("paper.jpeg");
+    background-size: contain;
+}
+#scissor{
+    background-image: url("scissor.jpeg");
+    background-size: contain;
+}
+
+.options_name{
+    height: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9.5rem;
+    font-size: 1.5rem;
+}
+
+.score{
+    height: 8rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15rem;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+}
+#user-score{
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 3rem;
+}
+#comp-score{
+    margin-left: 3rem;
+    margin-bottom: 0.5rem;
+    font-size: 3rem;
+}
+
+#msg1{
+    font-size: 1.5rem;
+    background-color: rgb(102, 4, 107);
+    color: white;
+    display: inline;
+    padding: 0.8rem;
+    border-radius: 1rem;
+}
+.result{
+    margin-left: 37rem;
+    margin-top: 2rem;
+}
